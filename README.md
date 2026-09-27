@@ -1,44 +1,75 @@
-# :wave: Hi, I'm Christian
+# :wave: Hi, I'm Lin
 
-### Frontend Engineer | React | TypeScript | Next.js | AI
+### Full-Stack AI Engineer | iGaming · Sportsbook · Live Casino | Next.js · Node.js · Python · LLMs
 
-Frontend Engineer with **10+ years of experience** building scalable, high-performance web applications and intuitive user experiences.
+Full-stack engineer with **[X]+ years of experience** building real-money gaming platforms end to end:
+sportsbooks, live casino, retail betting kiosks and the data pipelines, back offices and AI tooling behind them.
 
-## :male-technologist: About Me
+## :dart: What I Do
 
-I specialize in **React, TypeScript, Next.js, JavaScript, and modern frontend architecture**, with experience building reusable components, responsive interfaces, real-time applications, dashboards, and production-ready web platforms.
+I build **iGaming products from the odds feed to the bet slip**: ingesting and normalising odds from many
+sources, pricing and risk, bet placement and settlement, wallets and cashout, operator back offices, and
+the real-time front ends players and shops use every day.
 
-I also work with **AI/LLM technologies and AI-assisted development tools**, integrating AI capabilities into applications and using tools like **Cursor, GitHub Copilot, Claude Code, ChatGPT, Gemini, and Windsurf** to improve development, debugging, testing, and productivity.
+I also build with **AI and LLMs**, both in the product (event and team matching, anomaly detection on
+odds, agents for operations and support) and in my workflow (Claude Code, Cursor, Copilot) to ship faster
+with tests.
 
-My supporting experience includes **Node.js, REST APIs, WebSockets, AWS, Docker, CI/CD, and blockchain/Web3 integrations**.
+## :soccer: iGaming Expertise
+
+**Sportsbook**
+- Real-time odds feeds: multi-source ingestion, event and market mapping, canonical market catalogues
+- Pre-match and in-play betting: live state, market suspension, price-change handling, bet acceptance
+- Singles, multiples and systems; combo pricing; risk limits, liability and exposure monitoring
+- Automated settlement from verified results, void rules, re-settlement and audit trails
+
+**Live Casino & Casino**
+- Game aggregation and provider integrations (launch, wallet callbacks, sessions, round history)
+- Seamless wallet, transactions and reconciliation
+- Live dealer streaming integration and lobby UX
+
+**Platform & Retail**
+- Player account management, wallets, bonuses, KYC/AML hooks
+- Agent/shop hierarchies, commissions, GGR reporting
+- Retail **betting kiosks**: touchscreen UI, TOTP kiosk login, ticket printing, vouchers and cash-out
+- Horse racing (tote and fixed odds) and virtual sports
+
+## :robot: AI Engineering
+
+- LLM-powered features: entity matching (teams, leagues, markets), classification, summarisation
+- AI agents for operations: monitoring, anomaly triage, reporting
+- RAG and prompt engineering; OpenAI, Claude and Gemini APIs
+- AI-assisted development with strong review, tests and CI
 
 ## :toolbox: Tech Stack
 
-**Frontend:** React · Next.js · React Native · TypeScript · JavaScript · Redux · Tailwind CSS · Material UI · D3.js · GSAP
+**Frontend:** Next.js · React · TypeScript · Tailwind CSS · SSE / WebSockets · touch / kiosk UIs
 
-**AI:** OpenAI · GPT · Gemini · Claude · LLMs · RAG · AI Agents · AI Chatbots · Prompt Engineering
+**Backend:** Node.js · Python (FastAPI) · REST · WebSockets · job schedulers · web data pipelines
 
-**AI Tools:** Cursor · GitHub Copilot · Claude Code · ChatGPT · Gemini · Windsurf
+**Data:** PostgreSQL · Supabase · Redis · SQL migrations · realtime streams
 
-**Backend:** Node.js · Express · FastAPI · REST APIs · GraphQL · MongoDB · PostgreSQL · WebSockets
+**AI:** OpenAI · Claude · Gemini · LLM agents · RAG · prompt engineering
 
-**Web3:** Bittensor · Ethereum · Solana · Tron · EVM · Smart Contracts · Crypto Wallets
+**DevOps:** Linux · Nginx · systemd · Docker · GitHub Actions · CI/CD · Let's Encrypt · Cloudflare
 
-**Cloud & DevOps:** AWS · GCP · Docker · Nginx · GitHub Actions · CI/CD · Vercel
+## :rocket: Recent Work
 
-## :rocket: What I Build
-
-* High-performance React and Next.js applications
-* Scalable frontend architectures and reusable UI systems
-* AI-powered web applications and LLM integrations
-* Real-time dashboards and data visualization platforms
-* Web3 and blockchain interfaces
-* Full-stack applications with Node.js APIs
+- **Kiosk sportsbook platform:** retail betting terminals with live odds, ticket printing, vouchers,
+  agent back office, automated settlement and risk controls
+- **Odds aggregation pipeline:** many bookmaker and stats sources merged into one normalised feed,
+  with live suspension, results and settlement
+- **Casino integration:** game aggregator hookup with seamless wallet and session handling
 
 ## :handshake: Open To
 
-**Frontend Engineer · React / Next.js · TypeScript · AI-powered products · Web3 · Full-stack opportunities with a frontend focus**
+**Full-stack / AI engineering roles and contracts in iGaming:** sportsbook, live casino, betting platforms,
+odds feeds and AI-powered gaming products.
+
+## :mailbox: Contact
+
+- :e-mail: softvisiontech92@gmail.com
 
 ---
 
-:star: Feel free to explore my pinned repositories and projects.
+:star: Take a look at my pinned repositories.
