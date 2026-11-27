@@ -1,4 +1,4 @@
-# :wave: Hi, I'm Nicolo Mati
+# :wave: Hi, I'm Nicolo
 
 ### Full-Stack AI Engineer | iGaming · Sportsbook · Live Casino | Next.js · Node.js · Python · LLMs
 
